@@ -1,0 +1,131 @@
+{% load static %}
+<html>
+<style>
+	body
+	{
+	background-image:url('{% static 'Red & White Modern Bold Artificial Intelligence Review YouTube Thumbnail.png' %}');
+	background-size:100%;
+	background-repeat:no-repeat;
+	}
+	.tabtheme
+	{
+    font-weight:bold;
+	height:80px;
+	width:100%;
+	font-size:16px;
+	text-transform:uppercase;
+	text-align:center;
+	font-family:arial;
+	//box-shadow:10px 10px 10px gray;
+	animation:technosoft 2s;
+        position:relative;
+    margin-top:-10px;
+    //background-color: rgba(0, 0, 0, 0.44);
+    //color:white;
+	}
+    .formtheme{
+        margin-top:90px;
+        margin-left:140px;
+        color:#fa8035;
+        width:50%;
+        height:90px;
+        font-size:16px;
+
+        text-transform:uppercase;
+        text-align:center;
+        font-family:arial;
+        box-shadow:10px 10px 10px gray;
+        border-radius:30px;
+        animation:technosoft1 1s;
+        animation-fill-mode:forwards;
+        position:relative;
+        background-color: rgba(35, 151, 175, 0.61);
+        color:white;
+    }
+@keyframes technosoft1
+{
+	from{top:500%}
+	to{top:10%}
+}
+
+@keyframes technosoft
+{
+	from{left:-100%}
+	to{left:0%}
+}
+
+
+	h3
+	{
+	font-family:arial;
+	}
+.box:hover
+{
+	background-color: #1eeeee;
+    border-radius:30px;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+
+
+.texttheme{
+    width:270px;
+    height:40px;
+}
+.buttontheme{
+    width:300px;
+    height:45px;
+    text-transform:uppercase;
+    background-color:gray;
+    color:white;
+}
+.buttontheme:hover{
+    background-color:yellowgreen;
+}
+</style>
+
+<body>
+<table width=100% class="tabtheme">
+	<tr>
+        <td class="box"><a href="tutorsignup.html">home</a></td>
+        <td class="box"><a href="signin.html">course</a></td>
+        <td class="box"><a href="ordertutorurl">request tutor</a></td>
+        <td class="box"><a href="complainurl">complain</a></td>
+        <td class="box"><a href="sendrequesturl">setting</a></td>
+        <td class="box"><a href="homeurl">logout</a></td>
+	</tr>
+</table>
+
+<form action="tutorcomplaindburl" method="post">
+    {% csrf_token %}
+<table align="center" cellspacing="20px" class="formtheme">
+    <tr>
+        <td colspan="4">
+            <h1 style="color:white;font-family:arial;text-align:center;">T U T O R&nbsp;&nbsp;&nbsp;C O M P L A I N&nbsp;&nbsp;&nbsp;F O R M</h1>
+        </td>
+    </tr>
+    <tr>
+        <td>Tutor ID</td>
+    </tr>
+    <tr>
+        <td><input type="text" name="tid" class="texttheme" placeholder="Enter Tutor ID here" required> </td>
+    </tr>
+    <tr>
+        <td>Complain</td>
+    </tr>
+    <tr>
+        <td><input type="text" name="complain" class="texttheme" placeholder="Enter complain here" required></td>
+
+    </tr>
+
+    <tr></tr>
+    <tr>
+        <td><input type="submit" class="buttontheme" value="send complain"></td>
+    </tr>
+
+</table>
+</form>
+</body>
+</html>

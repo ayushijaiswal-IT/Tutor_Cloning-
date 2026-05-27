@@ -1,0 +1,99 @@
+{% load static %}
+<html>
+<style>
+	body
+	{
+
+	background-image:url('{% static 'Green and Black Neon Futuristic Welcome Back Video (3).gif' %}');
+	background-size:100%;
+	background-repeat:no-repeat;
+	}
+	.tabtheme
+	{
+
+	height:80px;
+	width:100%;
+	font-size:16px;
+	text-transform:uppercase;
+	text-align:center;
+	font-family:arial;
+	//box-shadow:10px 10px 10px gray;
+	animation:technosoft 2s;
+        position:relative;
+    margin-top:-10px;
+    background-color: rgba(9, 71, 154, 0.56);
+    color:white;
+	}
+@keyframes technosoft
+{
+	from{left:-100%}
+	to{left:0%}
+}
+
+	h3
+	{
+	font-family:arial;
+	}
+.box:hover
+{
+	background-color:red;
+    border-radius:30px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+.signuplink{
+    margin-left:500px;
+
+}
+h3{
+    font-family:Arial;
+    font-size:14px;
+}
+.imgbox{
+    box-shadow: 5px 5px 5px gray;
+    border-radius:40px;
+}
+</style>
+
+<body>
+<table width=100% class="tabtheme">
+	<tr>
+        <td class="box"><a href="homeurl">home</a></td>
+        <td class="box"><a href="abouturl">about</a></td>
+        <td class="box"><a href="servicesurl">services</a></td>
+        <td class="box"><a href="careerurl">career</a></td>
+        <td class="box"><a href="signinurl">signin</a></td>
+        <td class="box"><a href="signupurl">signup</a></td>
+        <td class="box"><a href="contacturl">contact</a></td>
+	</tr>
+</table>
+<table class="signuplink"  cellspacing="60px" style="margin-left:110px">
+    <tr align="center" >
+        <td class="anim1">
+            <img src="{%  static 'back.webp'  %}" class="imgbox" width="250px" height="250px">
+            <br>
+            <H2><a href="tutorsignupurl">TUTOR SIGNUP</a></H2>
+        </td>
+
+
+        <td class="anim2">
+            <img src="{%  static 'student.jpg'  %}" class="imgbox"  width="250px" height="250px">
+            <br>
+            <H2><a href="schoolsignupurl">SCHOOL SIGNUP</a></H2>
+        </td>
+    </tr>
+
+    <tr align="center">
+        <td class="anim3" colspan="2">
+            <img src="{%  static 'college.webp' %}" class="imgbox" width="250px" height="250px">
+            <br>
+            <H2><a href="collegesignupurl">COLLEGE SIGNUP</a></H2>
+        </td>
+    </tr>
+
+</table>
+</body>
+</html>

@@ -1,0 +1,184 @@
+{% load static %}
+<html>
+<style>
+	body
+	{
+	background-color:black;
+	background-position-y:50px;
+	background-image:url('{% static 'Green and Black Neon Futuristic Welcome Back Video (2).gif' %}');
+	background-size:100%;
+	background-repeat:no-repeat;
+	}
+	.tabtheme
+	{
+
+	height:80px;
+	width:100%;
+	font-size:16px;
+	text-transform:uppercase;
+	text-align:center;
+	font-family:arial;
+	//box-shadow:10px 10px 10px gray;
+	animation:technosoft 2s;
+        position:relative;
+    margin-top:-10px;
+    background-color: rgba(0, 0, 0, 0.44);
+    color:white;
+	}
+    .formtheme{
+        margin-top:40px;
+        margin-left:300px;
+        color:#fa8035;
+        width:59%;
+        height:90px;
+        font-size:16px;
+
+        text-transform:uppercase;
+        text-align:center;
+        font-family:arial;
+        box-shadow:10px 10px 10px gray;
+        border-radius:40px;
+        animation:technosoft1 1s;
+        animation-fill-mode:forwards;
+        position:relative;
+        background-color: rgba(35, 151, 175, 0.61);
+        color:white;
+    }
+@keyframes technosoft1
+{
+	from{top:500%}
+	to{top:10%}
+}
+
+@keyframes technosoft
+{
+	from{left:-100%}
+	to{left:0%}
+}
+
+	h3
+	{
+	font-family:arial;
+	}
+.box:hover
+{
+	background-color:red;
+    border-radius:30px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+.signuplink{
+    margin-left:500px;
+    margin-top:100px;
+}
+h3{
+    font-family:Arial;
+    font-size:12px;
+}
+.imgbox{
+    box-shadow: 5px 5px 5px gray;
+    border-radius:40px;
+}
+.texttheme{
+    width:260px;
+    height:30px;
+}
+.buttontheme{
+    width:300px;
+    height:30px;
+    text-transform:uppercase;
+    background-color:gray;
+    color:white;
+}
+.buttontheme:hover{
+    background-color:yellowgreen;
+}
+</style>
+
+<body>
+<form action="collegesignupdbcode" method="post">
+    {% csrf_token %}
+<table width=100% class="tabtheme">
+	<tr>
+        <td class="box"><a href="homeurl">home</a></td>
+        <td class="box"><a href="abouturl">about</a></td>
+        <td class="box"><a href="servicesurl">services</a></td>
+        <td class="box"><a href="careerurl">career</a></td>
+        <td class="box"><a href="signinurl">signin</a></td>
+        <td class="box"><a href="signupurl">signup</a></td>
+        <td class="box"><a href="contacturl">contact</a></td>
+	</tr>
+</table>
+<table align="center" cellspacing="20px" class="formtheme">
+    <tr>
+        <td colspan="4">
+            <h1 style="color:white;font-family:arial;text-align:center;">C O L L E G E &nbsp;&nbsp;&nbsp; S I G N U P &nbsp;&nbsp&nbsp; F O R M </h1>
+        </td>
+    </tr>
+    <tr>
+        <td>ID</td>
+        <td><input type="text" name="uid" class="texttheme" placeholder="Enter ID here" required> </td>
+        <td>Password</td>
+        <td><input type="password" name="pass" class="texttheme" placeholder="Enter password here" required</td>
+    </tr>
+    <tr>
+        <td>Full Name</td>
+        <td><input type="text" name="fnm" class="texttheme" placeholder="Enter Full Name here" required</td>
+        <td>Gender</td>
+        <td><select name="gen" class="texttheme" required>
+            <option>Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select></td>
+    </tr>
+    <tr>
+        <td>Contact</td>
+        <td><input type="number" name="cont" class="texttheme" placeholder="Enter contact here" required> </td>
+        <td>Mail ID</td>
+        <td><input type="email" name="mail" class="texttheme" placeholder="Enter mail id here" required</td>
+    </tr>
+    <tr>
+        <td>Address</td>
+        <td><textarea name="addr" class="texttheme" placeholder="Enter address here" required></textarea></td>
+        <td>City</td>
+        <td><select name="city" class="texttheme" required>
+            <option>Select City</option>
+            <option>Indore</option>
+            <option>Damoh</option>
+            <option>Bhopal</option>
+        </select></td>
+    </tr>
+    <tr>
+        <td>Pincode</td>
+        <td><input type="number" name="pin" class="texttheme" placeholder="Enter pincode here" required> </td>
+        <td>Date of birth</td>
+        <td><input type="date" name="dob" class="texttheme" required></td>
+    </tr>
+    <tr>
+        <td>University Name</td>
+        <td><input type="text" name="uninm" class="texttheme" placeholder="Enter University name here" required> </td>
+        <td>College Name</td>
+        <td><input type="text" name="clgnm" class="texttheme" placeholder="Enter College name here " required></input></td>
+    </tr>
+    <tr>
+        <td>Degree</td>
+        <td><input type="text" name="deg" class="texttheme" placeholder="Enter degree here" required> </td>
+        <td>Branch</td>
+        <td><input type="text" name="branch" class="texttheme" placeholder="Enter branch here" required></td>
+    </tr>
+    <tr>
+        <td>Semester</td>
+        <td><input type="number" name="sem" class="texttheme" placeholder="Enter Semester here" required></td>
+    </tr>
+    <tr>
+        <td colspan="4"><input type="submit" class="buttontheme" value="create account">
+        Already have an account <a href="signinurl">LOGIN HERE</a></td>
+    </tr>
+</table>
+</form>
+</body>
+</html>

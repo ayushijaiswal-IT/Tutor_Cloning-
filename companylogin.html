@@ -1,0 +1,131 @@
+{% load static %}
+<html>
+<style>
+	body
+	{
+
+	background-image:url('{% static 'Blue Modern AI Technology Presentation.jpg' %}');
+	background-size:100%;
+	background-repeat:no-repeat;
+	}
+	.tabtheme
+	{
+
+	height:80px;
+	width:100%;
+	font-size:16px;
+	text-transform:uppercase;
+	text-align:center;
+	font-family:arial;
+	//box-shadow:10px 10px 10px gray;
+	animation:technosoft 2s;
+        position:relative;
+    margin-top:-10px;
+    background-color: rgba(0, 0, 0, 0.44);
+    color:white;
+	}
+    .formtheme{
+        margin-top:150px;
+        margin-left:160px;
+        color:#fa8035;
+        width:35%;
+        height:90px;
+        font-size:16px;
+        align:center;
+        text-transform:uppercase;
+        text-align:center;
+        font-family:arial;
+        box-shadow:10px 10px 10px gray;
+        border-radius:30px;
+        animation:technosoft1 1s;
+        animation-fill-mode:forwards;
+        position:relative;
+        background-color: rgba(36, 172, 213, 0.86);
+        color:white;
+    }
+@keyframes technosoft1
+{
+	from{top:500%}
+	to{top:10%}
+}
+
+@keyframes technosoft
+{
+	from{left:-100%}
+	to{left:0%}
+}
+
+
+	h3
+	{
+	font-family:arial;
+	}
+.box:hover
+{
+	background-color:red;
+    border-radius:30px;
+}
+a {
+    color: white;
+    text-decoration: none;
+}
+.signuplink{
+    margin-left:500px;
+    margin-top:100px;
+}
+h3{
+    font-family:Arial;
+    font-size:14px;
+}
+.imgbox{
+    border-radius:40px;
+}
+.texttheme{
+    width:270px;
+    height:40px;
+}
+.buttontheme{
+    width:300px;
+    height:45px;
+    text-transform:uppercase;
+    background-color:gray;
+    color:white;
+}
+.buttontheme:hover{
+    background-color:yellowgreen;
+}
+</style>
+
+<body>
+
+<form action="companylogindbcode" method="POST">
+    {% csrf_token %}
+<table align="center" cellspacing="20px" class="formtheme">
+    <tr>
+        <td colspan="4">
+            <h1 style="color:white;font-family:arial;text-align:center;">C O M P A N Y &nbsp;&nbsp;&nbsp;L O G I N </h1>
+        </td>
+    </tr>
+    <tr>
+        <td>ID</td>
+    </tr>
+    <tr>
+        <td><input type="text" name="id" class="texttheme" placeholder="Enter User ID here" required> </td>
+    </tr>
+    <tr>
+        <td>Password</td>
+    </tr>
+    <tr>
+        <td><input type="password" name="pass" class="texttheme" placeholder="Enter Password here" required</td>
+
+    </tr>
+    <tr></tr>
+
+    <tr>
+        <td><input type="submit" class="buttontheme" value="sign in"</td>
+    </tr>
+
+</table>
+</form>
+</body>
+</html>

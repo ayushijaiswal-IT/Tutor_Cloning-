@@ -1,0 +1,86 @@
+{% load static %}
+<html>
+<style>
+	body
+	{
+
+	background-image:url('{% static '1.png' %}');
+	background-size:100%;
+	background-repeat:no-repeat;
+	}
+	.tabtheme
+	{
+    font-weight:bold;
+	height:80px;
+	width:100%;
+	font-size:16px;
+	text-transform:uppercase;
+	text-align:center;
+	font-family:arial;
+	//box-shadow:10px 10px 10px gray;
+	animation:technosoft 2s;
+        position:relative;
+    margin-top:-10px;
+    background-color: rgba(79, 167, 148, 0.44);
+    color:white;
+	}
+
+@keyframes technosoft
+{
+	from{left:-100%}
+	to{left:0%}
+}
+
+
+	h3
+	{
+	font-family:arial;
+	}
+.box:hover
+{
+	background-color:red;
+	border-radius:30px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+</style>
+
+<body>
+<table width=100% class="tabtheme">
+	<tr>
+        <td class="box"><a href="tutorsignup.html">home</a></td>
+        <td class="box"><a href="signin.html">course</a></td>
+        <td class="box"><a href="ordertutorurl">request tutor</a></td>
+        <td class="box"><a href="studentcomplainurl">complain</a></td>
+        <td class="box"><a href="college_pwd_settingurl">setting</a></td>
+        <td class="box"><a href="homeurl">logout</a></td>
+	</tr>
+</table>
+<!----
+<table width=43% height=12% style="margin-left: 60px">
+	<tr>
+	<td>
+	<marquee scrollamount=15px behaviour="scroll">
+    <h3>
+	just register & get to know about our new robo tutor services
+	</h3>
+	</marquee>
+	</td>
+	</tr>
+</table>
+<table width="100%" class="quotetheme">
+    <tr>
+        <marquee><h1>
+            <td>Witness the cutting-edge advancements in Artificial Intelligence</td>
+            <tr>
+                <td>that are setting new standards in tech industries worldwide.</td>
+            </tr>
+        </h1></marquee>
+    </tr>
+</table>
+----!>
+</body>
+</html>
